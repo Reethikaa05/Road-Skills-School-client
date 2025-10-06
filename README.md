@@ -1,25 +1,53 @@
-# Getting Started with Create React App
-This is Driving School Website . developed language is react, html, css, js
-i have use here bootstap frameworkd and somewhere material ui.
+# 🚗 Road Skills School — Client
 
-## authentication system
-here only one kinds of login option google.
-basically this is firebase login option
-note : when you want to login with google popup. try to click 2times.
+A **Driving School Web Application** built using React, Firebase, and Stripe.  
+This platform enables users to book driving lessons, make payments securely, and submit reviews with ease.
 
-##live website
-https://road-skills-school.web.app/
+---
 
-## Theme design idea
-this design i have get from themefores 
-you may chekcou out oginal design - hhttp://preview.themeforest.net/item/edlane-driving-school-wordpress-theme/full_screen_preview/23819623
+## ✨ Features
 
-##payment method 
-you can pay my stripe paymen(user must be logged in
+### 👥 Authentication
+- Firebase-based Google Login (click twice if the popup does not appear)
+- Admin dashboard for managing services and scheduling lessons
 
-## Admin Authentication System
-and admin can app any service also delete.
-he or she can find there shedule daily lesson by calendar (this is extra part)
+### 💳 Payment System
+- Integrated **Stripe** payment gateway for secure transactions
+- Users must be logged in to make payments
 
-## Normal User
-an normal user can add a review and take a service.
+### 🧭 User Experience
+- Normal users can add reviews and book driving lessons
+- Admins can approve, add, or delete services
+- Calendar-based daily lesson schedule
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technologies Used |
+|--------|------------------|
+| Frontend | React, HTML, CSS, JavaScript |
+| Frameworks | Bootstrap, Material UI |
+| Authentication | Firebase |
+| Payments | Stripe |
+| Hosting | Firebase Hosting |
+
+---
+
+## 🚀 Live Demo  
+🔗 [https://road-skills-school.web.app/](https://road-skills-school.web.app/)
+
+---
+
+## 🧑‍💻 How to Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/Ujjalzaman/Road-Skills-School-client.git
+cd Road-Skills-School-client
+
+# Install dependencies
+npm install
+
+# Start the app
+npm start
